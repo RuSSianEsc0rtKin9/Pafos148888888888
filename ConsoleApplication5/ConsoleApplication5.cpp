@@ -1,5 +1,9 @@
-﻿#include "ivan.h"
+﻿#pragma once
+#include "mira.h"
+using namespace std;
 
-int add(int a, int b) {
-    return a + b;
-}
+struct Reader
+{
+	int id;
+	string name;
+};
