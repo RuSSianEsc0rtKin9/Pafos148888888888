@@ -1,5 +1,5 @@
 ﻿#pragma once
-#include "mirra.h"
+#include "mira.h"
 using namespace std;
 
 struct Reader
