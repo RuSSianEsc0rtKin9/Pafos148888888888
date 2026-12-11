@@ -1,5 +1,5 @@
 ﻿#pragma once
-#include <string>
+#include "kari.h"
 using namespace std;
 
 struct Reader
